@@ -625,6 +625,154 @@
    "spoken": "What other registries showed on 2026-12-29. Palomar: Mark Vladimir Prizmic's formalisation registered 2026-12-10 (PALOMAR-2026-12-10-000029); Mark Vladimir Prizmic's formalisation registered 2026-12-15 (PALOMAR-2026-12-15-000022); Max Guillabert's formalisation registered 2026-12-15 (PALOMAR-2026-12-15-000036); Siddhartha Mahajan's formalisation registered 2026-12-19 (PALOMAR-2026-12-19-000145); Rahil Banthia's formalisation registered 2026-12-21 (PALOMAR-2026-12-21-000040). DeepMind formal-conjectures: main statement marked solved, linking a formal proof. erdosproblems.com: status open. None of these is a named human reading of the statement.",
    "finding_ids": [],
    "gap_ids": []
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos373-2026-12",
+   "pod": "DEBRIEF-math-erdos373",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2027-01-01T15:02:30Z",
+   "provenance": {
+    "source": "public data of the Palomar registry, google-deepmind/formal-conjectures and the erdosproblems.com database"
+   },
+   "cycle": "external-2027-01-01",
+   "dated": "2027-01-01",
+   "kind": "replay",
+   "by": null,
+   "preregistered": {
+    "question": "What do other registries show about this claim today?",
+    "rule": "status read from each registry's public data, pinned by commit or entry id; no new checking",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "external": {
+      "palomar": {
+       "status": "registered",
+       "entries": [
+        {
+         "id": "PALOMAR-2026-12-10-000029",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029",
+         "title": "Erdős Problem 373 from the abc conjecture",
+         "repository": "markprizmic1-source/erdos373-abc-lean",
+         "commit": "7645045cff72e79a51639cb6081b43ac8bf2e939",
+         "published_at": "2026-12-10T10:01:47Z",
+         "authors": [
+          "Mark Vladimir Prizmic"
+         ],
+         "status": "registered",
+         "pinned_here": false,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-15-000022",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022",
+         "title": "Erdős Problem 373 (unconditional, via OpenAI's Lean proof of abc)",
+         "repository": "markprizmic1-source/erdos373-lean",
+         "commit": "95789428061ba23a3fcda5509c0dbede0acbbc17",
+         "published_at": "2026-12-15T07:13:01Z",
+         "authors": [
+          "Mark Vladimir Prizmic"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-15-000036",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000036",
+         "title": "Erdős Problem 373",
+         "repository": "max-otc/crx-erdos-373",
+         "commit": "1116a2d9f6534135f84ab15e071672bff5fffb90",
+         "published_at": "2026-12-15T12:34:44Z",
+         "authors": [
+          "Max Guillabert"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-19-000145",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000145",
+         "title": "Surányi's Conjecture (Erdős Problem 373, suranyi variant)",
+         "repository": "Siddhartha-Mahajan/suranyi-lean",
+         "commit": "4bed305bd6c6483ccb9302893305b21e50e759c0",
+         "published_at": "2026-12-19T11:23:21Z",
+         "authors": [
+          "Siddhartha Mahajan"
+         ],
+         "status": "registered",
+         "pinned_here": false,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-21-000040",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000040",
+         "title": "Hickerson's conjecture and uniform finiteness for powers of factorials (Erdős 373)",
+         "repository": "anotb/power-factorials",
+         "commit": "0c18f3fc71e73e2b027c76bc0ba819a902fa8b38",
+         "published_at": "2026-12-21T05:40:28Z",
+         "authors": [
+          "Rahil Banthia"
+         ],
+         "status": "registered",
+         "pinned_here": false,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        }
+       ],
+       "searched": "data.palomar-registry.org by problem number and pinned repositories, 2027-01-01",
+       "id": "PALOMAR-2026-12-10-000029",
+       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029",
+       "repository": "markprizmic1-source/erdos373-abc-lean",
+       "claimant": "Mark Vladimir Prizmic"
+      },
+      "formal_conjectures": {
+       "main_statement": "solved",
+       "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000022",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/41890f07de2bce4e10139eb2ad7cc8d9a7ef1e7a/FormalConjectures/ErdosProblems/373.lean",
+       "commit": "41890f07de2bce4e10139eb2ad7cc8d9a7ef1e7a"
+      },
+      "erdosproblems": {
+       "state": "open (Lean)",
+       "source": "https://github.com/teorth/erdosproblems/blob/5a3e654740a8b144f19d5495d600b119be7d1d94/data/problems.yaml",
+       "commit": "5a3e654740a8b144f19d5495d600b119be7d1d94"
+      }
+     }
+    }
+   },
+   "spoken": "What other registries showed on 2027-01-01. Palomar: Mark Vladimir Prizmic's formalisation registered 2026-12-10 (PALOMAR-2026-12-10-000029); Mark Vladimir Prizmic's formalisation registered 2026-12-15 (PALOMAR-2026-12-15-000022); Max Guillabert's formalisation registered 2026-12-15 (PALOMAR-2026-12-15-000036); Siddhartha Mahajan's formalisation registered 2026-12-19 (PALOMAR-2026-12-19-000145); Rahil Banthia's formalisation registered 2026-12-21 (PALOMAR-2026-12-21-000040). DeepMind formal-conjectures: main statement marked solved, linking a formal proof. erdosproblems.com: status open (Lean). None of these is a named human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
   }
  ],
  "findings": [],
